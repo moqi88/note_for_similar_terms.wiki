@@ -8,6 +8,8 @@
 * http://www.jandb.cn/
 * https://shadowsocks.com/
 * https://github.com/XX-net/XX-Net
+* http://zjubag.com/
+* https://www.usessh001.com/
 * 曲径（Dead）
 * 土行孙（无限期停止用户注册）
 * 谢公屐
