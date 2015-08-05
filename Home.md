@@ -8,6 +8,7 @@
 * http://www.jandb.cn/
 * https://shadowsocks.com/
 * https://github.com/XX-net/XX-Net
+* http://vpnso.com/
 * http://zjubag.com/
 * https://www.usessh001.com/
 * 曲径（Dead）
